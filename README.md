@@ -5,7 +5,7 @@ UTS Take-Home Pemrograman Bergerak (3 SKS) — Universitas Al Azhar Indonesia
 | | |
 |---|---|
 | Nama | Zikrul Naufal Aqil |
-| NIM | 0112513044 |
+| NIM | 0112523044 |
 | Topik | B — Agenda Tugas Kuliah (digit NIM terakhir: 4) |
 | Link video | `<isi link video>` |
 
