@@ -5,8 +5,8 @@ UTS Take-Home Pemrograman Bergerak (3 SKS) — Universitas Al Azhar Indonesia
 | | |
 |---|---|
 | Nama | Zikrul Naufal Aqil |
-| NIM | `<isi NIM>` |
-| Topik | B — Agenda Tugas Kuliah (digit NIM terakhir 1/4/7) |
+| NIM | 0112513044 |
+| Topik | B — Agenda Tugas Kuliah (digit NIM terakhir: 4) |
 | Link video | `<isi link video>` |
 
 ## Deskripsi
@@ -73,4 +73,4 @@ Compose UI  →  ViewModel (StateFlow UiState)  →  Repository  →  Room (DAO 
 - **Bagian yang dibantu:** konfigurasi Gradle (`libs.versions.toml`, `build.gradle.kts`), `AndroidManifest.xml`,
   dan seluruh file Kotlin di `data/`, `ui/viewmodel/`, `ui/navigation/`, `ui/screen/`, `ui/components/`,
   `TugasKuApplication.kt`, `MainActivity.kt`, serta draf README ini. Kode tersebut ditulis oleh AI.
-- **Peran mahasiswa:** `<jelaskan: menjalankan build, menguji di emulator/HP, memperbaiki error, mengisi data demo, mempelajari kode, merekam video>`
+- **Peran mahasiswa:** membuat project awal di Android Studio, menjalankan Gradle Sync dan build, mengatasi kendala emulator (beralih ke emulator Pixel 10a), menguji seluruh fitur di emulator, menginput lima data demonstrasi, mengelola commit Git, mempelajari kode untuk verifikasi, serta merekam dan menarasikan video penjelasan.
