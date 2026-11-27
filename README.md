@@ -61,11 +61,11 @@ Compose UI  →  ViewModel (StateFlow UiState)  →  Repository  →  Room (DAO 
 ## Data demonstrasi (diinput manual saat demo)
 | Nama Tugas | Mata Kuliah | Catatan | Status |
 |---|---|---|---|
-| `<isi sendiri>` | | | |
-| `<isi sendiri>` | | | |
-| `<isi sendiri>` | | | |
-| `<isi sendiri>` | | | |
-| `<isi sendiri>` | | | |
+| Simulasi Hello World | Mobile Programming | Download Android Studio dan jalankan hello world lalu submit | Belum selesai |
+| PERHITUNGAN GRAYSCALE | JST/ANN | Demo program Jupyter Notebook untuk menghitung progres perhitungan grayscale | Belum selesai |
+| Simulasi Cuda | Komputasi Paralel | Membuat simulasi CUDA pada Jupyter Notebook, bisa memakai Google Colab | Belum selesai |
+| KUIS | MANAJEMEN PPL | Kuis di e-learning | Belum selesai |
+| TUGAS AUTOMATA | TBA | Jelaskan definisi regular grammar beserta contoh dan diagramnya | Belum selesai |
 
 ## Deklarasi Penggunaan AI
 - **Alat:** Claude (Anthropic), model Claude Opus 5.5, melalui aplikasi Claude dengan akses ke folder project.
